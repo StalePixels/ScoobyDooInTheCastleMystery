@@ -6,7 +6,17 @@ Velma, Fred, Daphne and Shaggy are in jars, each somewhere up in a castle. Climb
 
 The levels, ghosts, texts and sounds come from the original while the game runs. The program has none of it. It is a new engine with our own colours on the original's pictures, made with [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
-<img src="docs/screenshots/title.png" width="320" height="256" alt="The title: Velma, Scooby, Shaggy, Daphne and Fred"> <img src="docs/screenshots/velma.png" width="320" height="256" alt="Scooby and the ghouls beside Velma's jar"> <img src="docs/screenshots/springs.png" width="320" height="256" alt="Springs in the green halls of level 2">
+<img src="docs/screenshots/velma.png" width="320" height="256" alt="Scooby punches a ghoul beside Velma's jar"> <img src="docs/screenshots/title.png" width="320" height="256" alt="The title: Velma, Scooby, Shaggy, Daphne and Fred"> <img src="docs/screenshots/springs.png" width="320" height="256" alt="Springs in the green halls of level 2">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Scooby Doo in the Castle Mystery Enhancer](https://spun.nextbestnetwork.com/catalogue/c9bury). On a Next with SPUN:
+
+```
+.spun get c9bury
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/c9bury/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/scooby_doo_in_the_castle_mystery](https://www.stalepixels.com/dev/spooge/scooby_doo_in_the_castle_mystery/).
 
 ## What you need
 
