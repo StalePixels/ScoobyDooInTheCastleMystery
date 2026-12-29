@@ -1,0 +1,4 @@
+load.c
+world.c
+scene.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_9bit_save.c
